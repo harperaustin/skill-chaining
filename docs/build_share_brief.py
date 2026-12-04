@@ -55,7 +55,7 @@ def main():
     plt.rcParams.update({"pdf.fonttype": 42, "font.family": "DejaVu Sans"})
     fig = plt.figure(figsize=(16, 9), facecolor="#F5F7FB")
 
-    # The same composition is exported to both a vector PDF and a Slack-ready JPG.
+    # The same composition is exported to both a vector PDF and a JPG.
     rounded_box(fig, 0.0, 0.895, 1.0, 0.105, INK, radius=0.001)
     label(fig, 0.035, 0.974, "DOWNSTREAM-AWARE STEERING OF A DIFFUSION SKILL",
           size=23, color="white", weight="bold")

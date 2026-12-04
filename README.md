@@ -1,9 +1,9 @@
 # Downstream-aware steering in a two-skill diffusion chain
 
-This is a compact, shareable copy of the research prototype. It contains the
-current 2D task, the frozen PyTorch checkpoints, the final-chunk steering
-evaluation, key result files, and matched success/failure animations. The
-original development workspace remains separate.
+This repository contains the current 2D task, frozen PyTorch checkpoints,
+final-chunk steering evaluation, key result files, and matched
+success/failure animations. The original development workspace remains
+separate.
 
 ## Start here
 
@@ -12,7 +12,7 @@ original development workspace remains separate.
 - [Experiment history](docs/experiment_history.md): the intermediate task
   designs, negative results, final results, and unresolved questions.
 - [One-page PDF](docs/skill_chaining_research_brief.pdf) and
-  [JPG](docs/skill_chaining_research_brief.jpg): ready to share in Slack.
+  [JPG](docs/skill_chaining_research_brief.jpg): visual summary.
 
 ## Task and skills
 
